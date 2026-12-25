@@ -1,59 +1,74 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Mohammed Ayaan Adil Ahmed: messy human input, working agents. Agentic AI, cloud, backend." width="100%">
-</div>
+<img src="assets/banner.svg" alt="Mohammed Ayaan Adil Ahmed. I like building things and bringing people along." width="100%">
 
-<br>
+### Hi, I'm Ayaan 👋
 
-I'm a third-year CSE student at Alliance University in Bengaluru who loves hackathons and building things fast. I work mostly with AI agents, cloud, and backend, and I usually lead the team and write most of the code.
+I'm a third year Computer Science student at Alliance University in Bengaluru. I build things, mostly with AI agents and the cloud, and I run student tech communities where others can build too.
 
-**Open to internships.** If you've got something interesting, say hi.
+**I'm looking for internships.** [Email me](mailto:m.ayaan.a.ahmed@gmail.com) if you'd like to talk.
 
-### Find me
+[Portfolio](https://mohammedayaan.me) · [LinkedIn](https://www.linkedin.com/in/mohammed-ayaan-adil-ahmed/) · [Devpost](https://devpost.com/AdDeLoOp) · [Medium](https://medium.com/@m.ayaan.a.ahmed) · [dev.to](https://dev.to/mohammed_ayaanadilahmed) · [LeetCode](https://leetcode.com/u/AdDeLoOp/) · [HackerRank](https://www.hackerrank.com/profile/1286_Ayaan)
 
-<p>
-  <a href="https://mohammedayaan.me"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-mohammedayaan.me-D62A1F?style=for-the-badge&labelColor=0D0E0B"></a>
-  <a href="mailto:m.ayaan.a.ahmed@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say_hello-D62A1F?style=for-the-badge&labelColor=0D0E0B"></a>
-  <a href="https://www.linkedin.com/in/mohammed-ayaan-adil-ahmed-540868311/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-connect-D62A1F?style=for-the-badge&labelColor=0D0E0B"></a>
-</p>
+## 🟣 Build line
 
-<p>
-  <a href="https://devpost.com/AdDeLoOp"><img alt="Devpost" src="https://img.shields.io/badge/devpost-AdDeLoOp-F2EFE6?style=flat-square&labelColor=0D0E0B"></a>
-  <a href="https://dev.to/mohammed_ayaanadilahmed"><img alt="dev.to" src="https://img.shields.io/badge/dev.to-articles-F2EFE6?style=flat-square&labelColor=0D0E0B"></a>
-  <a href="https://medium.com/@m.ayaan.a.ahmed"><img alt="Medium" src="https://img.shields.io/badge/medium-writing-F2EFE6?style=flat-square&labelColor=0D0E0B"></a>
-  <a href="https://leetcode.com/u/AdDeLoOp/"><img alt="LeetCode" src="https://img.shields.io/badge/leetcode-AdDeLoOp-F2EFE6?style=flat-square&labelColor=0D0E0B"></a>
-  <a href="https://www.hackerrank.com/profile/1286_Ayaan"><img alt="HackerRank" src="https://img.shields.io/badge/hackerrank-1286__Ayaan-F2EFE6?style=flat-square&labelColor=0D0E0B"></a>
-</p>
+**🤖 Agents and developer tools**
+- [AccessAgent](https://github.com/git791/Access-Agent): finds accessibility problems on a site, fixes and checks them, then opens a pull request
+- [Steward](https://github.com/git791/Steward): Slack agent that remembers what people promised to do
+- [Meridian](https://github.com/git791/Meridian): schedules meetings, sends invites and writes summaries
+- [ChronosDAG](https://github.com/git791/ChronosDAG): keeps incident history straight when services get renamed
 
-### Selected work
+**🌱 Social good**
+- [NeighbourNode](https://github.com/git791/NeighbourNode): keeps community fridges stocked
+- [NetraMitra](https://github.com/git791/RetinaSathi): explainable eye screening for diabetic retinopathy (prototype)
+- [Calm Aid](https://github.com/git791/Calm-Aid): voice and camera first aid assistant
+- [JanSetu](https://github.com/git791/JanSetu): groups citizen complaints to help decide where funds go
+- [TerraPulse](https://github.com/git791/TerraPulse): local disaster risk scores
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**KaanKhol**](https://github.com/git791/KaanKhol) · [live](https://kaankhol.pages.dev) | Decodes Indian railway announcements in three languages by cross-checking multiple speech passes against the timetable | Cloudflare Workers, Hono, Gnani STT/TTS, D1 |
-| [**BizBoost AI**](https://github.com/git791/BizBoost-AI) | Turns a Hindi voice note into a bilingual WhatsApp catalog post for small shops | Amazon Bedrock Nova, Lambda, DynamoDB, Next.js |
-| [**NetraMitra**](https://github.com/git791/RetinaSathi) | Explainable diabetic retinopathy screening for rural health centres | MATLAB, Gemini, FastAPI, Next.js, AWS ECS |
-| [**VaneLoop**](https://github.com/git791/VaneLoop) · [live](https://vane-loop.vercel.app) | Turbofan fleet health monitoring and remaining-useful-life prediction on NASA C-MAPSS data | Cassandra (AstraDB), Redis, FastAPI SSE, Next.js |
-| [**AccessAgent**](https://github.com/git791/Access-Agent) | Audits a site for accessibility, writes the fix in a sandbox, verifies it, then opens a PR | TypeScript, Playwright, axe-core, Inngest |
-| [**Steward**](https://github.com/git791/Steward) · [live](https://steward-sq1v.onrender.com) | Slack agent that tracks spoken commitments and grant obligations for non-profits | Gemini 2.5 Flash, MCP, Airtable, Google Drive |
+**🗣️ Language and everyday business**
+- [KaanKhol](https://github.com/git791/KaanKhol): makes sense of noisy railway announcements
+- [BizBoost AI](https://github.com/git791/BizBoost-AI): turns a Hindi voice note into a WhatsApp post for a shop
+- [TalentDNA](https://github.com/git791/TalentDNA): matches 100,000+ candidates to a job and explains why
+- [Ordivanta](https://ordivanta.vercel.app): plans factory shifts
+- [AutoPay](https://github.com/git791/AutoPay): recurring UPI payments between people, with simulated wallets
 
-More on [mohammedayaan.me/projects](https://mohammedayaan.me/projects).
+**📊 Data, simulation and sport**
+- [VaneLoop](https://github.com/git791/VaneLoop): predicts how long aircraft engines have left
+- [ChainGuard AI](https://github.com/git791/Chain-Guard-AI): tracks shipments and suggests better routes
+- [StochastiX](https://github.com/git791/StochastiX): simulates how train delays spread
+- [Footy Mind](https://github.com/git791/Footy-Mind): 3D football tactics with an AI assistant
+- [TrackSentinel](https://github.com/git791/Track-Sentinel): race safety alerts
 
-### Highlights
+**🎮 Games and play**
+- [Tellus Ignota](https://github.com/git791/Tellus-Ignota): a Reddit community uncovers one shared map
+- [Couch Rivals](https://github.com/git791/Couch-Rivals): fans play along during a football match
+- [OnGod](https://github.com/git791/OnGod): turns group chat claims into prediction markets
+- [Neon Snake and Beats](https://github.com/git791/Neon-Snake-and-Beats): retro snake with music
 
-- Finalist, Cardano Hackathon Asia, IBW Edition 2025 (led team UnderDogs)
-- Semi-finalist, FuelEd Hackathon (Oct 2025)
-- 3rd place, Battle of Bytes, GDG on Campus (Feb 2025)
-- 21 hackathons entered since 2025, mostly with teams I led
+Many of these were built with teammates.
 
-### What I'm part of
+## 🟠 Compete line
 
-- **Leading:** AWS Student Builder Group Leader · President, Hack Club · Vice Chair, IEEE Student Branch (all at Alliance University)
-- **Also:** Industry & Outreach Co-Lead, SIG FutureTech & GenAI · IIC Student Co-ordinator · HackerRank Campus Crew · Delhivery Campus Ambassador
-- **Work:** backend at STARDY AI
-- I've run 3 events, the largest with 250+ students.
+I've joined 35+ since 2025. Some I'm happy about:
 
-### What I reach for
+| Result | Event |
+| --- | --- |
+| 🥈 2nd place | DevCampus 2026, GDG on Campus |
+| 🥉 3rd place | Battle of Bytes 2026, GDG on Campus |
+| Top 100 | AI for Bharat (AWS) |
+| Top 100 of 600+ | Moonshot by AETHRA, solo |
+| Top 112 shortlist | Cardano Hackathon Asia 2025, as team lead |
 
-**Languages:** Python · TypeScript · JavaScript · C++
-**Agents & AI:** Google ADK · Gemini · Amazon Bedrock · MCP · Strands Agents · LangChain
-**Web & backend:** Next.js · React · FastAPI · Node · Three.js · Docker
-**Cloud & data:** AWS · Google Cloud · Cloudflare Workers · PostgreSQL · DynamoDB · Cassandra · Redis
+## 🟢 Organise line
+
+- **AWS Student Builder Group Leader**
+- **President, Hack Club.** Co-ran MLH Hack Days with 250+ students, a Shipaton demo day, a Flutter + AI workshop and an overnight hackathon
+- **Vice Chair, IEEE Student Branch**
+- Also: HackerRank Campus Crew, Delhivery Campus Ambassador, IIC Student Coordinator, Industry and Outreach Co-Lead for the Future Tech and GenAI group
+
+**Work:** backend developer at STARDY AI.
+
+## 🧰 Tools I use
+
+**Languages:** Python, TypeScript, JavaScript, C++<br>
+**Agents and AI:** Google ADK, Gemini, Amazon Bedrock, Strands Agents, MCP, LangChain<br>
+**Web and backend:** Next.js, React, FastAPI, Node, Three.js, Docker<br>
+**Cloud and data:** AWS, Google Cloud, Cloudflare, PostgreSQL, DynamoDB, Cassandra, Redis
